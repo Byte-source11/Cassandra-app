@@ -1,0 +1,3 @@
+com/example/cassandraapp/config/CassandraConnector.class
+com/example/cassandraapp/App.class
+com/example/cassandraapp/repository/UserActivityRepository.class
